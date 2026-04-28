@@ -1,0 +1,45 @@
+{
+  "ticker": "AMZN",
+  "snapshot_id": "2026-04-15",
+  "captured_at": "2026-04-14T16:00:00Z",
+  "fundamentals": {
+    "revenue_ttm": 151429010306,
+    "revenue_growth_yoy": 11.4,
+    "gross_margin": 37.0,
+    "op_margin": 23.9,
+    "fcf_ttm": 28953226771,
+    "net_debt_to_ebitda": 2.2
+  },
+  "price_action": {
+    "close": 255.4,
+    "pct_change_1m": -5.4,
+    "pct_change_6m": 8.7,
+    "relative_strength": 0.31,
+    "atr": 2.95
+  },
+  "valuation": {
+    "pe": 19.8,
+    "ev_ebitda": 15.8,
+    "ps": 5.0,
+    "pb": 6.6,
+    "peg": 1.7
+  },
+  "quality": {
+    "roic": 9.5,
+    "gross_margin_stability": 0.71,
+    "fcf_conversion": 1.01,
+    "revenue_concentration": 0.42
+  },
+  "freshness": {
+    "fundamentals": "2026-04-10T00:00:00Z",
+    "price_action": "2026-04-14T16:00:00Z",
+    "valuation": "2026-04-14T16:00:00Z",
+    "quality": "2026-03-28T00:00:00Z"
+  },
+  "sources": {
+    "fundamentals": "company_10q_2026-04-10",
+    "price_action": "exchange_close_2026-04-14",
+    "valuation": "consensus_estimate_2026-04-14",
+    "quality": "company_10q_2026-03-28"
+  }
+}

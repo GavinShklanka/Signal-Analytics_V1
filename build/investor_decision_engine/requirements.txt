@@ -1,0 +1,6 @@
+# Signal Analytics — runtime dependencies for Slice 1
+# Tested against Python 3.13.5
+# Block 3+ will add Alpaca, yfinance; Block 5 will add Together AI client
+streamlit>=1.45.1,<2.0.0
+pydantic>=2.10.3,<3.0.0
+PyYAML>=6.0.2,<7.0.0

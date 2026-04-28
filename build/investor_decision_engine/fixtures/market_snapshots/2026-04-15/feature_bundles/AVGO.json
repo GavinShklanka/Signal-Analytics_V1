@@ -1,0 +1,45 @@
+{
+  "ticker": "AVGO",
+  "snapshot_id": "2026-04-15",
+  "captured_at": "2026-04-14T16:00:00Z",
+  "fundamentals": {
+    "revenue_ttm": 328263104760,
+    "revenue_growth_yoy": 23.2,
+    "gross_margin": 73.4,
+    "op_margin": 61.1,
+    "fcf_ttm": 77470092723,
+    "net_debt_to_ebitda": 1.6
+  },
+  "price_action": {
+    "close": 325.54,
+    "pct_change_1m": 0.6,
+    "pct_change_6m": 21.0,
+    "relative_strength": 0.84,
+    "atr": 5.92
+  },
+  "valuation": {
+    "pe": 41.0,
+    "ev_ebitda": 32.8,
+    "ps": 10.2,
+    "pb": 8.2,
+    "peg": 1.8
+  },
+  "quality": {
+    "roic": 40.1,
+    "gross_margin_stability": 0.78,
+    "fcf_conversion": 1.07,
+    "revenue_concentration": 0.54
+  },
+  "freshness": {
+    "fundamentals": "2026-04-10T00:00:00Z",
+    "price_action": "2026-04-14T16:00:00Z",
+    "valuation": "2026-04-14T16:00:00Z",
+    "quality": "2026-03-28T00:00:00Z"
+  },
+  "sources": {
+    "fundamentals": "company_10q_2026-04-10",
+    "price_action": "exchange_close_2026-04-14",
+    "valuation": "consensus_estimate_2026-04-14",
+    "quality": "company_10q_2026-03-28"
+  }
+}

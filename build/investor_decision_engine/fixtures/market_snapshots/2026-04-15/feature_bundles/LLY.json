@@ -1,0 +1,45 @@
+{
+  "ticker": "LLY",
+  "snapshot_id": "2026-04-15",
+  "captured_at": "2026-04-14T16:00:00Z",
+  "fundamentals": {
+    "revenue_ttm": 466812419613,
+    "revenue_growth_yoy": 11.4,
+    "gross_margin": 57.1,
+    "op_margin": 30.9,
+    "fcf_ttm": 115396030128,
+    "net_debt_to_ebitda": -0.1
+  },
+  "price_action": {
+    "close": 54.28,
+    "pct_change_1m": -13.1,
+    "pct_change_6m": -13.9,
+    "relative_strength": 0.87,
+    "atr": 9.3
+  },
+  "valuation": {
+    "pe": 25.9,
+    "ev_ebitda": 20.7,
+    "ps": 6.5,
+    "pb": 6.2,
+    "peg": 2.3
+  },
+  "quality": {
+    "roic": 9.4,
+    "gross_margin_stability": 0.95,
+    "fcf_conversion": 0.77,
+    "revenue_concentration": 0.12
+  },
+  "freshness": {
+    "fundamentals": "2026-04-10T00:00:00Z",
+    "price_action": "2026-04-14T16:00:00Z",
+    "valuation": "2026-04-14T16:00:00Z",
+    "quality": "2026-03-28T00:00:00Z"
+  },
+  "sources": {
+    "fundamentals": "company_10q_2026-04-10",
+    "price_action": "exchange_close_2026-04-14",
+    "valuation": "consensus_estimate_2026-04-14",
+    "quality": "company_10q_2026-03-28"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "ticker": "CRWD",
+  "snapshot_id": "2026-04-15",
+  "captured_at": "2026-04-14T16:00:00Z",
+  "fundamentals": {
+    "revenue_ttm": 288847628064,
+    "revenue_growth_yoy": 48.5,
+    "gross_margin": 60.8,
+    "op_margin": 43.1,
+    "fcf_ttm": 53610119769,
+    "net_debt_to_ebitda": 2.8
+  },
+  "price_action": {
+    "close": 190.27,
+    "pct_change_1m": -3.6,
+    "pct_change_6m": 1.6,
+    "relative_strength": 0.56,
+    "atr": 5.53
+  },
+  "valuation": {
+    "pe": 37.8,
+    "ev_ebitda": 30.2,
+    "ps": 9.4,
+    "pb": 9.5,
+    "peg": 0.8
+  },
+  "quality": {
+    "roic": 27.6,
+    "gross_margin_stability": 0.94,
+    "fcf_conversion": 0.64,
+    "revenue_concentration": 0.38
+  },
+  "freshness": {
+    "fundamentals": "2026-03-15T00:00:00Z",
+    "price_action": "2026-04-14T16:00:00Z",
+    "valuation": "2026-04-14T16:00:00Z",
+    "quality": "2026-03-10T00:00:00Z"
+  },
+  "sources": {
+    "fundamentals": "scraped_tier_3",
+    "price_action": "exchange_close_2026-04-14",
+    "valuation": "consensus_estimate_2026-04-14",
+    "quality": "proxy_imputed"
+  }
+}

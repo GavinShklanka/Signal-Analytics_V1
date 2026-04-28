@@ -1,0 +1,45 @@
+{
+  "ticker": "UPST",
+  "snapshot_id": "2026-04-15",
+  "captured_at": "2026-04-14T16:00:00Z",
+  "fundamentals": {
+    "revenue_ttm": 466198462766,
+    "revenue_growth_yoy": 11.4,
+    "gross_margin": null,
+    "op_margin": 38.5,
+    "fcf_ttm": 123449352940,
+    "net_debt_to_ebitda": 0.4
+  },
+  "price_action": {
+    "close": 644.61,
+    "pct_change_1m": -13.4,
+    "pct_change_6m": 26.4,
+    "relative_strength": 0.56,
+    "atr": 14.02
+  },
+  "valuation": {
+    "pe": 10.3,
+    "ev_ebitda": 8.2,
+    "ps": 2.6,
+    "pb": 5.6,
+    "peg": 0.9
+  },
+  "quality": {
+    "roic": 13.6,
+    "gross_margin_stability": 0.73,
+    "fcf_conversion": 0.69,
+    "revenue_concentration": 0.25
+  },
+  "freshness": {
+    "fundamentals": "2026-03-15T00:00:00Z",
+    "price_action": "2026-04-14T16:00:00Z",
+    "valuation": "2026-04-14T16:00:00Z",
+    "quality": "2026-03-10T00:00:00Z"
+  },
+  "sources": {
+    "fundamentals": "scraped_tier_3",
+    "price_action": "exchange_close_2026-04-14",
+    "valuation": "consensus_estimate_2026-04-14",
+    "quality": "proxy_imputed"
+  }
+}

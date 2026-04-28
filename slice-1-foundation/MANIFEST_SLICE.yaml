@@ -1,0 +1,200 @@
+prompts:
+- id: FOUND-00-payloads
+  path: 00_foundation/00_payloads.md
+  slice: 1
+  depends_on: []
+  writes:
+  - core/__init__.py
+  - core/payloads.py
+  - core/personas.py
+  - core/freshness.py
+  - core/contracts.py
+  pdf_sections:
+  - streamlit_plan.4.3
+  - streamlit_plan.16
+  - streamlit_plan.31
+- id: FOUND-01-engine-mode
+  path: 00_foundation/01_engine_mode.md
+  slice: 1
+  depends_on:
+  - FOUND-00-payloads
+  writes:
+  - core/engine_mode.py
+  - config/engine_mode.toml
+  pdf_sections:
+  - streamlit_plan.46
+- id: FOUND-02-copy-locks
+  path: 00_foundation/02_copy_locks.md
+  slice: 1
+  depends_on:
+  - FOUND-00-payloads
+  writes:
+  - copy/__init__.py
+  - copy/locks.py
+  - copy/banners.py
+  - copy/labels.py
+  - copy/public_claims_lock.py
+  - copy/forbidden_terms.py
+  pdf_sections:
+  - streamlit_plan.3.5
+  - streamlit_plan.49
+  - streamlit_plan.33
+  - dashboard_preview.2
+- id: FIX-10-universe-personas
+  path: 10_fixtures/10_universe_and_personas.md
+  slice: 1
+  depends_on:
+  - FOUND-00-payloads
+  writes:
+  - fixtures/universe.json
+  - fixtures/personas.json
+  - data/__init__.py
+  - data/schemas.py
+  - data/loaders.py
+  pdf_sections:
+  - streamlit_plan.5.4
+  - streamlit_plan.8
+  - dashboard_preview.2
+- id: FIX-11-feature-bundles
+  path: 10_fixtures/11_feature_bundles.md
+  slice: 1
+  depends_on:
+  - FIX-10-universe-personas
+  writes:
+  - fixtures/market_snapshots/2026-04-15/feature_bundles/*.json
+  - fixtures/manifest.json
+  pdf_sections:
+  - streamlit_plan.5.3
+  - streamlit_plan.8.3
+- id: SCORE-20-opportunity
+  path: 20_scoring/20_opportunity_scorer.md
+  slice: 1
+  depends_on:
+  - FOUND-00-payloads
+  - FIX-11-feature-bundles
+  writes:
+  - scoring/__init__.py
+  - scoring/opportunity.py
+  - scoring/weights.py
+  pdf_sections:
+  - streamlit_plan.5
+- id: SCORE-21-break-risk
+  path: 20_scoring/21_break_risk_scorer.md
+  slice: 1
+  depends_on:
+  - SCORE-20-opportunity
+  writes:
+  - scoring/break_risk.py
+  pdf_sections:
+  - streamlit_plan.5
+- id: SCORE-22-data-confidence
+  path: 20_scoring/22_data_confidence_scorer.md
+  slice: 1
+  depends_on:
+  - SCORE-20-opportunity
+  writes:
+  - scoring/data_confidence.py
+  pdf_sections:
+  - streamlit_plan.5
+- id: SCORE-23-engine-drivers
+  path: 20_scoring/23_engine_and_drivers.md
+  slice: 1
+  depends_on:
+  - SCORE-20-opportunity
+  - SCORE-21-break-risk
+  - SCORE-22-data-confidence
+  writes:
+  - scoring/engine.py
+  - scoring/drivers.py
+  - scoring/no_composite_guard.py
+  pdf_sections:
+  - streamlit_plan.5.1
+  - streamlit_plan.5.2
+  - streamlit_plan.12
+- id: STATE-30-session
+  path: 30_state/30_session.md
+  slice: 1
+  depends_on:
+  - FOUND-00-payloads
+  writes:
+  - state/__init__.py
+  - state/session.py
+  pdf_sections:
+  - streamlit_plan.4
+- id: COMP-40-core-components
+  path: 40_components/40_core_components.md
+  slice: 1
+  depends_on:
+  - FOUND-00-payloads
+  - FOUND-02-copy-locks
+  - STATE-30-session
+  writes:
+  - components/__init__.py
+  - components/score_trio.py
+  - components/freshness_badge.py
+  - components/research_only_banner.py
+  - components/compliance_banner.py
+  - components/persona_selector.py
+  - components/provider_status_strip.py
+  - components/driver_list.py
+  - components/degraded_state.py
+  - components/empty_state.py
+  - components/fixture_watermark.py
+  - components/invalidation_chip.py
+  pdf_sections:
+  - streamlit_plan.4.7
+  - dashboard_preview.2
+  - dashboard_preview.10
+- id: SHELL-80-app-shell
+  path: 80_shell/80_app_shell.md
+  slice: 1
+  depends_on:
+  - COMP-40-core-components
+  - STATE-30-session
+  - FOUND-01-engine-mode
+  writes:
+  - app.py
+  - .streamlit/config.toml
+  pdf_sections:
+  - streamlit_plan.4.1
+  - streamlit_plan.4.6
+  - dashboard_preview.2
+- id: PAGE-50-home
+  path: 50_pages/50_home.md
+  slice: 1
+  depends_on:
+  - SHELL-80-app-shell
+  - SCORE-23-engine-drivers
+  writes:
+  - pages/1_Home.py
+  pdf_sections:
+  - streamlit_plan.3.1
+  - dashboard_preview.3
+  - dashboard_preview.4.1
+- id: PAGE-51-radar
+  path: 50_pages/51_radar.md
+  slice: 1
+  depends_on:
+  - SHELL-80-app-shell
+  - SCORE-23-engine-drivers
+  writes:
+  - pages/2_Radar.py
+  pdf_sections:
+  - streamlit_plan.3.2
+  - dashboard_preview.4.2
+- id: PAGE-52-opportunity
+  path: 50_pages/52_opportunity.md
+  slice: 1
+  depends_on:
+  - SHELL-80-app-shell
+  - SCORE-23-engine-drivers
+  writes:
+  - pages/3_Opportunity.py
+  - components/qualitative_panel.py
+  - services/__init__.py
+  - services/qualitative_base.py
+  - services/qualitative_stub.py
+  pdf_sections:
+  - streamlit_plan.3.3
+  - streamlit_plan.6
+  - dashboard_preview.4.3

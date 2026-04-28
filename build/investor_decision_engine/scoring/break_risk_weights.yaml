@@ -1,0 +1,18 @@
+gavin:
+  valuation_fragility_weight: 1.2
+  margin_fragility_weight: 1.0
+  concentration_fragility_weight: 0.8
+  leverage_fragility_weight: 0.9
+  technical_fragility_weight: 1.4
+aidan:
+  valuation_fragility_weight: 0.9
+  margin_fragility_weight: 1.3
+  concentration_fragility_weight: 1.2
+  leverage_fragility_weight: 1.4
+  technical_fragility_weight: 0.6
+neutral:
+  valuation_fragility_weight: 1.0
+  margin_fragility_weight: 1.0
+  concentration_fragility_weight: 1.0
+  leverage_fragility_weight: 1.0
+  technical_fragility_weight: 1.0

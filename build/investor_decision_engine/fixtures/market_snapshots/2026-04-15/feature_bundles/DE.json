@@ -1,0 +1,45 @@
+{
+  "ticker": "DE",
+  "snapshot_id": "2026-04-15",
+  "captured_at": "2026-04-14T16:00:00Z",
+  "fundamentals": {
+    "revenue_ttm": 443865354213,
+    "revenue_growth_yoy": 5.4,
+    "gross_margin": 25.5,
+    "op_margin": 36.4,
+    "fcf_ttm": 129253591147,
+    "net_debt_to_ebitda": -1.4
+  },
+  "price_action": {
+    "close": 688.72,
+    "pct_change_1m": -8.5,
+    "pct_change_6m": 58.5,
+    "relative_strength": 0.33,
+    "atr": 10.63
+  },
+  "valuation": {
+    "pe": 17.8,
+    "ev_ebitda": 14.2,
+    "ps": 4.5,
+    "pb": 8.5,
+    "peg": 3.3
+  },
+  "quality": {
+    "roic": 18.4,
+    "gross_margin_stability": 0.9,
+    "fcf_conversion": 0.8,
+    "revenue_concentration": 0.56
+  },
+  "freshness": {
+    "fundamentals": "2026-04-10T00:00:00Z",
+    "price_action": "2026-04-14T16:00:00Z",
+    "valuation": "2026-04-14T16:00:00Z",
+    "quality": "2026-03-28T00:00:00Z"
+  },
+  "sources": {
+    "fundamentals": "company_10q_2026-04-10",
+    "price_action": "exchange_close_2026-04-14",
+    "valuation": "consensus_estimate_2026-04-14",
+    "quality": "company_10q_2026-03-28"
+  }
+}

@@ -1,0 +1,7 @@
+# ENGINE MODE LOCK
+# The only permitted value for `mode` in v1 is "personal_validation_only".
+# Changing this requires the governance process described in
+# docs/canonical/VALIDATION_LAYER_MODE_LOCK.md and explicit legal/compliance review
+# recorded outside this file.
+
+mode = "personal_validation_only"

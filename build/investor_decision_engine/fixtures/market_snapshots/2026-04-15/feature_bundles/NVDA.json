@@ -1,0 +1,45 @@
+{
+  "ticker": "NVDA",
+  "snapshot_id": "2026-04-15",
+  "captured_at": "2026-04-14T16:00:00Z",
+  "fundamentals": {
+    "revenue_ttm": 437193972804,
+    "revenue_growth_yoy": 37.0,
+    "gross_margin": 57.4,
+    "op_margin": 38.2,
+    "fcf_ttm": 123813333098,
+    "net_debt_to_ebitda": 2.1
+  },
+  "price_action": {
+    "close": 652.91,
+    "pct_change_1m": -9.6,
+    "pct_change_6m": 36.3,
+    "relative_strength": 0.82,
+    "atr": 14.24
+  },
+  "valuation": {
+    "pe": 35.1,
+    "ev_ebitda": 28.1,
+    "ps": 8.8,
+    "pb": 5.7,
+    "peg": 0.9
+  },
+  "quality": {
+    "roic": 39.7,
+    "gross_margin_stability": 0.97,
+    "fcf_conversion": 0.62,
+    "revenue_concentration": 0.38
+  },
+  "freshness": {
+    "fundamentals": "2026-04-10T00:00:00Z",
+    "price_action": "2026-04-14T16:00:00Z",
+    "valuation": "2026-04-14T16:00:00Z",
+    "quality": "2026-03-28T00:00:00Z"
+  },
+  "sources": {
+    "fundamentals": "company_10q_2026-04-10",
+    "price_action": "exchange_close_2026-04-14",
+    "valuation": "consensus_estimate_2026-04-14",
+    "quality": "company_10q_2026-03-28"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "ticker": "WMT",
+  "snapshot_id": "2026-04-15",
+  "captured_at": "2026-04-14T16:00:00Z",
+  "fundamentals": {
+    "revenue_ttm": 148552370242,
+    "revenue_growth_yoy": 8.5,
+    "gross_margin": 43.6,
+    "op_margin": 25.3,
+    "fcf_ttm": 30066999737,
+    "net_debt_to_ebitda": -0.1
+  },
+  "price_action": {
+    "close": 486.99,
+    "pct_change_1m": -6.4,
+    "pct_change_6m": -14.3,
+    "relative_strength": 0.43,
+    "atr": 6.32
+  },
+  "valuation": {
+    "pe": 21.8,
+    "ev_ebitda": 17.4,
+    "ps": 5.5,
+    "pb": 9.8,
+    "peg": 2.6
+  },
+  "quality": {
+    "roic": 8.6,
+    "gross_margin_stability": 0.96,
+    "fcf_conversion": 1.19,
+    "revenue_concentration": 0.14
+  },
+  "freshness": {
+    "fundamentals": "2026-04-10T00:00:00Z",
+    "price_action": "2026-04-14T16:00:00Z",
+    "valuation": "2026-04-14T16:00:00Z",
+    "quality": "2026-03-28T00:00:00Z"
+  },
+  "sources": {
+    "fundamentals": "company_10q_2026-04-10",
+    "price_action": "exchange_close_2026-04-14",
+    "valuation": "consensus_estimate_2026-04-14",
+    "quality": "company_10q_2026-03-28"
+  }
+}

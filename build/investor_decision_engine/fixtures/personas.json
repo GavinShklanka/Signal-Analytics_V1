@@ -1,0 +1,35 @@
+[
+  {
+    "id": "gavin",
+    "display_name": "Gavin (Tactical)",
+    "description": "Tactical-first orientation; highly weights opportunity and requires frequent evaluation.",
+    "weight_profile": {
+      "opportunity": 1.2,
+      "break_risk": 1.0,
+      "data_confidence": 1.0
+    },
+    "cadence_preference": "daily"
+  },
+  {
+    "id": "aidan",
+    "display_name": "Aidan (Compounder)",
+    "description": "Long-term compounder orientation; prioritizes resilient fundamentals and lower break risk.",
+    "weight_profile": {
+      "opportunity": 0.8,
+      "break_risk": 1.5,
+      "data_confidence": 1.2
+    },
+    "cadence_preference": "monthly"
+  },
+  {
+    "id": "neutral",
+    "display_name": "Neutral Baseline",
+    "description": "Balanced baseline evaluation independent of tactical/long-term skew.",
+    "weight_profile": {
+      "opportunity": 1.0,
+      "break_risk": 1.0,
+      "data_confidence": 1.0
+    },
+    "cadence_preference": "weekly"
+  }
+]

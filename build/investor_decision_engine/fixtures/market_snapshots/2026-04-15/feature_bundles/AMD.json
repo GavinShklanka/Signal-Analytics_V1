@@ -1,0 +1,45 @@
+{
+  "ticker": "AMD",
+  "snapshot_id": "2026-04-15",
+  "captured_at": "2026-04-14T16:00:00Z",
+  "fundamentals": {
+    "revenue_ttm": 31851435335,
+    "revenue_growth_yoy": 29.8,
+    "gross_margin": 66.0,
+    "op_margin": 49.7,
+    "fcf_ttm": 4000540278,
+    "net_debt_to_ebitda": 3.5
+  },
+  "price_action": {
+    "close": 573.28,
+    "pct_change_1m": 8.7,
+    "pct_change_6m": 16.7,
+    "relative_strength": 0.59,
+    "atr": 9.52
+  },
+  "valuation": {
+    "pe": 36.3,
+    "ev_ebitda": 29.0,
+    "ps": 9.1,
+    "pb": 7.2,
+    "peg": 1.2
+  },
+  "quality": {
+    "roic": 48.0,
+    "gross_margin_stability": 0.94,
+    "fcf_conversion": 1.19,
+    "revenue_concentration": 0.37
+  },
+  "freshness": {
+    "fundamentals": "2026-04-10T00:00:00Z",
+    "price_action": "2026-04-14T16:00:00Z",
+    "valuation": "2026-04-14T16:00:00Z",
+    "quality": "2026-03-28T00:00:00Z"
+  },
+  "sources": {
+    "fundamentals": "company_10q_2026-04-10",
+    "price_action": "exchange_close_2026-04-14",
+    "valuation": "consensus_estimate_2026-04-14",
+    "quality": "company_10q_2026-03-28"
+  }
+}

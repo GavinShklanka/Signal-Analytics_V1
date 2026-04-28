@@ -1,0 +1,45 @@
+{
+  "ticker": "JPM",
+  "snapshot_id": "2026-04-15",
+  "captured_at": "2026-04-14T16:00:00Z",
+  "fundamentals": {
+    "revenue_ttm": 444909822860,
+    "revenue_growth_yoy": 14.9,
+    "gross_margin": null,
+    "op_margin": 34.8,
+    "fcf_ttm": 118523976810,
+    "net_debt_to_ebitda": 2.3
+  },
+  "price_action": {
+    "close": 355.83,
+    "pct_change_1m": -14.5,
+    "pct_change_6m": -3.7,
+    "relative_strength": 0.89,
+    "atr": 12.95
+  },
+  "valuation": {
+    "pe": 13.5,
+    "ev_ebitda": 10.8,
+    "ps": 3.4,
+    "pb": 4.1,
+    "peg": 0.9
+  },
+  "quality": {
+    "roic": 13.7,
+    "gross_margin_stability": 0.7,
+    "fcf_conversion": 0.91,
+    "revenue_concentration": 0.42
+  },
+  "freshness": {
+    "fundamentals": "2026-04-10T00:00:00Z",
+    "price_action": "2026-04-14T16:00:00Z",
+    "valuation": "2026-04-14T16:00:00Z",
+    "quality": "2026-03-28T00:00:00Z"
+  },
+  "sources": {
+    "fundamentals": "company_10q_2026-04-10",
+    "price_action": "exchange_close_2026-04-14",
+    "valuation": "consensus_estimate_2026-04-14",
+    "quality": "company_10q_2026-03-28"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "ticker": "UNP",
+  "snapshot_id": "2026-04-15",
+  "captured_at": "2026-04-14T16:00:00Z",
+  "fundamentals": {
+    "revenue_ttm": 227663504935,
+    "revenue_growth_yoy": 14.1,
+    "gross_margin": 34.4,
+    "op_margin": 23.9,
+    "fcf_ttm": 43529262144,
+    "net_debt_to_ebitda": 2.3
+  },
+  "price_action": {
+    "close": 501.33,
+    "pct_change_1m": -5.6,
+    "pct_change_6m": -20.3,
+    "relative_strength": 0.55,
+    "atr": 10.42
+  },
+  "valuation": {
+    "pe": 21.6,
+    "ev_ebitda": 17.3,
+    "ps": 5.4,
+    "pb": 7.5,
+    "peg": 1.5
+  },
+  "quality": {
+    "roic": 12.1,
+    "gross_margin_stability": 0.81,
+    "fcf_conversion": 1.1,
+    "revenue_concentration": 0.15
+  },
+  "freshness": {
+    "fundamentals": "2026-04-10T00:00:00Z",
+    "price_action": "2026-04-14T16:00:00Z",
+    "valuation": "2026-04-14T16:00:00Z",
+    "quality": "2026-03-28T00:00:00Z"
+  },
+  "sources": {
+    "fundamentals": "company_10q_2026-04-10",
+    "price_action": "exchange_close_2026-04-14",
+    "valuation": "consensus_estimate_2026-04-14",
+    "quality": "company_10q_2026-03-28"
+  }
+}

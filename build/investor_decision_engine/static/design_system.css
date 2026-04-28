@@ -1,0 +1,45 @@
+/* Section 1: @import for the three Google Fonts per DESIGN_SYSTEM.md §1.1 */
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap');
+
+/* Section 2: :root CSS custom properties for the five core colors per DESIGN_SYSTEM.md §2.1 */
+/* Section 3: :root CSS custom properties for the semantic palette per DESIGN_SYSTEM.md §2.2 */
+:root {
+    --page-bg: #F8F6F2;
+    --ink-primary: #1A1F2A;
+    --ink-secondary: #3E4750;
+    --ink-muted: #8A8A8A;
+    --banner-navy: #0B1220;
+    --accent-teal: #0F5F56;
+
+    --status-positive: #3F6B4E;
+    --status-positive-bg: #D4E3DA;
+    --status-warning: #8B5A1E;
+    --status-warning-bg: #EFE0C9;
+    --status-negative: #7C2D12;
+    --status-negative-bg: #E8D0C4;
+    --surface-card: #FFFFFF;
+    --surface-overlay: #EEEAE1;
+    --border-default: #D4D0C8;
+    --border-dashed: #C9C3B8;
+    --border-emphasis-teal: #0F5F56;
+    --border-emphasis-amber: #8B5A1E;
+    --border-emphasis-positive: #3F6B4E;
+}
+
+/* Section 4: Streamlit body and main background overrides */
+.stApp {
+    background: var(--page-bg) !important;
+}
+
+body, .stApp {
+    font-family: 'IBM Plex Sans', system-ui, sans-serif;
+    color: var(--ink-primary);
+}
+
+/* Section 5: Utility class .sa-card--parallel for the dashed-border card variant per DESIGN_SYSTEM.md §3.2 */
+.sa-card--parallel {
+    background: var(--surface-card);
+    border: 1px dashed var(--border-dashed);
+    padding: 24px;
+    border-radius: 3px;
+}

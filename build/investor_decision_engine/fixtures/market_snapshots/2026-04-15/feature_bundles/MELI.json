@@ -1,0 +1,45 @@
+{
+  "ticker": "MELI",
+  "snapshot_id": "2026-04-15",
+  "captured_at": "2026-04-14T16:00:00Z",
+  "fundamentals": {
+    "revenue_ttm": 218719604973,
+    "revenue_growth_yoy": 12.1,
+    "gross_margin": 43.4,
+    "op_margin": 24.6,
+    "fcf_ttm": 43044018259,
+    "net_debt_to_ebitda": 3.4
+  },
+  "price_action": {
+    "close": 572.63,
+    "pct_change_1m": 10.4,
+    "pct_change_6m": -24.4,
+    "relative_strength": 0.34,
+    "atr": 12.94
+  },
+  "valuation": {
+    "pe": 15.8,
+    "ev_ebitda": 12.6,
+    "ps": 4.0,
+    "pb": 9.5,
+    "peg": 1.3
+  },
+  "quality": {
+    "roic": 10.9,
+    "gross_margin_stability": 0.93,
+    "fcf_conversion": 0.95,
+    "revenue_concentration": 0.41
+  },
+  "freshness": {
+    "fundamentals": "2026-04-10T00:00:00Z",
+    "price_action": "2026-04-14T16:00:00Z",
+    "valuation": "2026-04-14T16:00:00Z",
+    "quality": "2026-03-28T00:00:00Z"
+  },
+  "sources": {
+    "fundamentals": "company_10q_2026-04-10",
+    "price_action": "exchange_close_2026-04-14",
+    "valuation": "consensus_estimate_2026-04-14",
+    "quality": "company_10q_2026-03-28"
+  }
+}

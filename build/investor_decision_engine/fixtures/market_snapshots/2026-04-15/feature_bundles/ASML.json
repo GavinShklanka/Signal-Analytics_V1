@@ -1,0 +1,45 @@
+{
+  "ticker": "ASML",
+  "snapshot_id": "2026-04-15",
+  "captured_at": "2026-04-14T16:00:00Z",
+  "fundamentals": {
+    "revenue_ttm": 62647182473,
+    "revenue_growth_yoy": 35.5,
+    "gross_margin": 51.7,
+    "op_margin": 35.6,
+    "fcf_ttm": 10725197639,
+    "net_debt_to_ebitda": 0.1
+  },
+  "price_action": {
+    "close": 745.76,
+    "pct_change_1m": -1.7,
+    "pct_change_6m": -10.2,
+    "relative_strength": 0.86,
+    "atr": 4.39
+  },
+  "valuation": {
+    "pe": 41.5,
+    "ev_ebitda": 33.2,
+    "ps": 10.4,
+    "pb": 8.6,
+    "peg": 1.2
+  },
+  "quality": {
+    "roic": 45.2,
+    "gross_margin_stability": 0.97,
+    "fcf_conversion": 1.03,
+    "revenue_concentration": 0.23
+  },
+  "freshness": {
+    "fundamentals": "2026-04-10T00:00:00Z",
+    "price_action": "2026-04-14T16:00:00Z",
+    "valuation": "2026-04-14T16:00:00Z",
+    "quality": "2026-03-28T00:00:00Z"
+  },
+  "sources": {
+    "fundamentals": "company_10q_2026-04-10",
+    "price_action": "exchange_close_2026-04-14",
+    "valuation": "consensus_estimate_2026-04-14",
+    "quality": "company_10q_2026-03-28"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "ticker": "CAT",
+  "snapshot_id": "2026-04-15",
+  "captured_at": "2026-04-14T16:00:00Z",
+  "fundamentals": {
+    "revenue_ttm": 180530474939,
+    "revenue_growth_yoy": 8.5,
+    "gross_margin": 25.7,
+    "op_margin": 30.0,
+    "fcf_ttm": 43327313985,
+    "net_debt_to_ebitda": 0.3
+  },
+  "price_action": {
+    "close": 413.73,
+    "pct_change_1m": 1.8,
+    "pct_change_6m": 33.5,
+    "relative_strength": 0.65,
+    "atr": 14.02
+  },
+  "valuation": {
+    "pe": 20.7,
+    "ev_ebitda": 16.6,
+    "ps": 5.2,
+    "pb": 6.7,
+    "peg": 2.4
+  },
+  "quality": {
+    "roic": 14.4,
+    "gross_margin_stability": 0.86,
+    "fcf_conversion": 1.04,
+    "revenue_concentration": 0.22
+  },
+  "freshness": {
+    "fundamentals": "2026-03-05T00:00:00Z",
+    "price_action": "2026-04-14T16:00:00Z",
+    "valuation": "2026-04-14T16:00:00Z",
+    "quality": "2026-03-28T00:00:00Z"
+  },
+  "sources": {
+    "fundamentals": "company_10q_2026-03-05",
+    "price_action": "exchange_close_2026-04-14",
+    "valuation": "consensus_estimate_2026-04-14",
+    "quality": "company_10q_2026-03-28"
+  }
+}

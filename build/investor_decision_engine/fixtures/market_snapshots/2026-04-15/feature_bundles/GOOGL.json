@@ -1,0 +1,45 @@
+{
+  "ticker": "GOOGL",
+  "snapshot_id": "2026-04-15",
+  "captured_at": "2026-04-14T16:00:00Z",
+  "fundamentals": {
+    "revenue_ttm": 347827029808,
+    "revenue_growth_yoy": 5.5,
+    "gross_margin": 33.0,
+    "op_margin": 13.6,
+    "fcf_ttm": 37843580843,
+    "net_debt_to_ebitda": -0.1
+  },
+  "price_action": {
+    "close": 669.27,
+    "pct_change_1m": 17.4,
+    "pct_change_6m": 22.1,
+    "relative_strength": 0.35,
+    "atr": 6.05
+  },
+  "valuation": {
+    "pe": 17.9,
+    "ev_ebitda": 14.3,
+    "ps": 4.5,
+    "pb": 2.6,
+    "peg": 3.3
+  },
+  "quality": {
+    "roic": 9.0,
+    "gross_margin_stability": 0.91,
+    "fcf_conversion": 1.14,
+    "revenue_concentration": 0.13
+  },
+  "freshness": {
+    "fundamentals": "2026-04-10T00:00:00Z",
+    "price_action": "2026-04-14T16:00:00Z",
+    "valuation": "2026-04-14T16:00:00Z",
+    "quality": "2026-03-28T00:00:00Z"
+  },
+  "sources": {
+    "fundamentals": "company_10q_2026-04-10",
+    "price_action": "exchange_close_2026-04-14",
+    "valuation": "consensus_estimate_2026-04-14",
+    "quality": "company_10q_2026-03-28"
+  }
+}

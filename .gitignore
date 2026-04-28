@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+build/*
+!build/investor_decision_engine/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Coach-side artifacts (NOT for partner repo)
+prompts_dispatched/
+verification_output*.txt
+take_*.py
+take_*screenshot*.py
+take_*screenshots*.py
+*.last_session
+.last_session
+
+# Antigravity working files
+*.webp
+streamlit_*verify*.webp
+artifacts/
+
+# Build artifacts
+*.log
+*.tmp

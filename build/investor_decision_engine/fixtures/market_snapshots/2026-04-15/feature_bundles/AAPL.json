@@ -1,0 +1,45 @@
+{
+  "ticker": "AAPL",
+  "snapshot_id": "2026-04-15",
+  "captured_at": "2026-04-14T16:00:00Z",
+  "fundamentals": {
+    "revenue_ttm": 314871648968,
+    "revenue_growth_yoy": 53.2,
+    "gross_margin": 66.4,
+    "op_margin": 54.8,
+    "fcf_ttm": 82874218008,
+    "net_debt_to_ebitda": 0.3
+  },
+  "price_action": {
+    "close": 256.18,
+    "pct_change_1m": 8.7,
+    "pct_change_6m": -22.5,
+    "relative_strength": 0.76,
+    "atr": 3.74
+  },
+  "valuation": {
+    "pe": 35.3,
+    "ev_ebitda": 28.2,
+    "ps": 8.8,
+    "pb": 7.7,
+    "peg": 0.7
+  },
+  "quality": {
+    "roic": 21.7,
+    "gross_margin_stability": 0.71,
+    "fcf_conversion": 0.6,
+    "revenue_concentration": 0.47
+  },
+  "freshness": {
+    "fundamentals": "2026-04-10T00:00:00Z",
+    "price_action": "2026-04-14T16:00:00Z",
+    "valuation": "2026-04-14T16:00:00Z",
+    "quality": "2026-03-28T00:00:00Z"
+  },
+  "sources": {
+    "fundamentals": "company_10q_2026-04-10",
+    "price_action": "exchange_close_2026-04-14",
+    "valuation": "consensus_estimate_2026-04-14",
+    "quality": "company_10q_2026-03-28"
+  }
+}

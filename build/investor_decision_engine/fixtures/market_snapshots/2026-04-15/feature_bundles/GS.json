@@ -1,0 +1,45 @@
+{
+  "ticker": "GS",
+  "snapshot_id": "2026-04-15",
+  "captured_at": "2026-04-14T16:00:00Z",
+  "fundamentals": {
+    "revenue_ttm": 88745705817,
+    "revenue_growth_yoy": 14.9,
+    "gross_margin": null,
+    "op_margin": 38.3,
+    "fcf_ttm": 23570859465,
+    "net_debt_to_ebitda": 1.3
+  },
+  "price_action": {
+    "close": 135.79,
+    "pct_change_1m": 19.2,
+    "pct_change_6m": -29.8,
+    "relative_strength": 0.81,
+    "atr": 7.51
+  },
+  "valuation": {
+    "pe": 12.5,
+    "ev_ebitda": 10.0,
+    "ps": 3.1,
+    "pb": 3.3,
+    "peg": 0.8
+  },
+  "quality": {
+    "roic": 14.3,
+    "gross_margin_stability": 0.94,
+    "fcf_conversion": 0.73,
+    "revenue_concentration": 0.21
+  },
+  "freshness": {
+    "fundamentals": "2026-04-10T00:00:00Z",
+    "price_action": "2026-04-14T16:00:00Z",
+    "valuation": "2026-04-14T16:00:00Z",
+    "quality": "2026-03-28T00:00:00Z"
+  },
+  "sources": {
+    "fundamentals": "company_10q_2026-04-10",
+    "price_action": "exchange_close_2026-04-14",
+    "valuation": "consensus_estimate_2026-04-14",
+    "quality": "company_10q_2026-03-28"
+  }
+}
